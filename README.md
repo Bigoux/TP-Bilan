@@ -39,7 +39,7 @@ docker --version && docker compose version
 echo "Docker et Docker Compose installés."
 ```
 
-![image.png](Images/image.png)
+![image.png](images/image.png)
 
 cela va nous permettre d’exécuter le fichier pour eviter d’écrire une nouvelle fois les commandes, optimisation du temps.
 
@@ -124,24 +124,24 @@ volumes:
 
 Puis effectuer la commande `docker compose config` si cela fonctionne alors il devrait afficher la config sinon il affiche la ligne avec l’erreur.
 
-![image.png](Images/image%201.png)
+![image.png](images/image%201.png)
 
 ## Lancement des contenairs
 
 Enutilisant la commande `docker compose up -d` .
 
-![image.png](Images/image%202.png)
+![image.png](images/image%202.png)
 
 elle va nous permettre de récupérer les images dont on a besoins et de créer les contenairs :
 
-![image.png](Images/image%203.png)
+![image.png](images/image%203.png)
 
 # Teste depuis le navigateur
 
 Ip en 192.168.20.63 vers le wordpress ports 8080
 
-![image.png](Images/image%204.png)
+![image.png](images/image%204.png)
 
 Puis vers Zabbix en ports 8081 on peut se connecter avec les log Admin et mdp zabbix.
 
-![image.png](Images/image%205.png)
+![image.png](images/image%205.png)

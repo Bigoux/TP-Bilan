@@ -94,8 +94,8 @@ services:
     image: zabbix/zabbix-server-mysql:ubuntu-7.0-latest
     restart: unless-stopped
     depends_on:
-	    zabbix_db:
-		    condition: service_healthy
+zabbix_db:
+condition: service_healthy
     ports: ["10051:10051"]
     environment:
       DB_SERVER_HOST: zabbix-db
